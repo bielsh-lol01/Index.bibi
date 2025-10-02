@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Apostilas — Ensino Fundamental e Médio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #0a0a0a;
+      color: #e0e6f0;
+    }
+    h2 {
+      margin-top: 30px;
+      text-align: center;
+      color: #3a86ff;
+      font-size: 22px;
+    }
+    .ano {
+      background: #121212;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 14px;
+      width: 90%;
+      box-shadow: 0 0 12px rgba(58,134,255,0.3);
+    }
+    .ano h3 {
+      margin: 0 0 12px 0;
+      font-size: 20px;
+      color: #fff;
+      border-bottom: 1px solid rgba(58,134,255,0.4);
+      padding-bottom: 6px;
+    }
+    .volume {
+      margin: 18px 0;
+    }
+    .volume h4 {
+      color: #3a86ff;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+    .link {
+      display: block;
+      background: #1e1e1e;
+      color: #e0e6f0;
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin: 6px 0;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.25s ease;
+      border: 1px solid transparent;
+    }
+    .link:hover {
+      background: #3a86ff;
+      color: #fff;
+      border-color: #1a4fb8;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(58,134,255,0.4);
+    }
+    .breve-box {
+      background: #1b1b1b;
+      border-radius: 8px;
+      padding: 14px;
+      text-align: center;
+      color: #bbb;
+      font-style: italic;
+      border: 1px dashed #3a86ff;
+    }
+    .popup {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+    .popup.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .popup-content {
+      background: #1b1b1b;
+      padding: 20px 30px;
+      border-radius: 12px;
+      text-align: center;
+      color: #ccc;
+      font-size: 18px;
+      max-width: 400px;
+      box-shadow: 0 0 15px rgba(58,134,255,0.5);
+      position: relative;
+      transform: scale(0.8);
+      transition: transform 0.3s ease;
+    }
+    .popup.show .popup-content {
+      transform: scale(1);
+    }
+    .popup-content .close-btn {
+      position: absolute;
+      top: 8px;
+      right: 12px;
+      background: transparent;
+      border: none;
+      color: #888;
+      font-size: 20px;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+    .popup-content .close-btn:hover {
+      color: #f55;
+    }
+  </style>
+</head>
+<body>
+  <h2>📚 Ensino Fundamental — Anos 6º a 9º</h2>
+
+  <!-- 6º Ano -->
+  <div class="ano">
+    <h3>6º Ano</h3>
+    <div class="volume">
+      <h4>Volume 1</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128857/1071504.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128878/1071714.pdf">Língua Portuguesa</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128874/1071692.pdf">Matemática</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 2</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/134823/1161288.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/135153/1167415.pdf">Língua Portuguesa</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 3</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/138026/1262512.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/137970/1261821.pdf">Língua Portuguesa</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 4</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/146052/1369041.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/143239/1339972.pdf">Língua Portuguesa</a>
+    </div>
+  </div>
+
+  <!-- 7º Ano -->
+  <div class="ano">
+    <h3>7º Ano</h3>
+    <div class="volume">
+      <h4>Volume 1</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128859/1071663.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128879/1071719.pdf">Língua Portuguesa</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128875/1071698.pdf">Matemática</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 2</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/134825/1161386.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/135154/1167428.pdf">Língua Portuguesa</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 3</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/138028/1262518.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/137972/1261834.pdf">Língua Portuguesa</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 4</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/143249/1340054.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/143241/1339982.pdf">Língua Portuguesa</a>
+    </div>
+  </div>
+
+  <!-- 8º Ano -->
+  <div class="ano">
+    <h3>8º Ano</h3>
+    <div class="volume">
+      <h4>Volume 1</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128871/1071664.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128880/1071722.pdf">Língua Portuguesa</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128876/1071703.pdf">Matemática</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 2</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/134884/1161968.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/135158/1167452.pdf">Língua Portuguesa</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 3</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/138030/1262528.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/137974/1261839.pdf">Língua Portuguesa</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 4</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/143251/1340077.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/143243/1339995.pdf">Língua Portuguesa</a>
+    </div>
+  </div>
+
+  <!-- 9º Ano -->
+  <div class="ano">
+    <h3>9º Ano</h3>
+    <div class="volume">
+      <h4>Volume 1</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128872/1071670.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128881/1071729.pdf">Língua Portuguesa</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/128877/1071712.pdf">Matemática</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 2</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/134887/1161988.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/135159/1167461.pdf">Língua Portuguesa</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 3</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/138032/1262543.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/137976/1261848.pdf">Língua Portuguesa</a>
+      <a class="link" href="https://files.catbox.moe/b81xgi.pdf">Matemática</a>
+      <a class="link" href="https://files.catbox.moe/n3g69h.pdf">(Outro material)</a>
+    </div>
+    <div class="volume">
+      <h4>Volume 4</h4>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/143253/1340092.pdf">Ciências / História / Geografia</a>
+      <a class="link" href="https://acervocmsp.educacao.sp.gov.br/143245/1340004.pdf">Língua Portuguesa</a>
+    </div>
+  </div>
+
+  <h2>🎓 Ensino Médio — 1º ao 3º Ano</h2>
+  <div class="ano"><h3>1º Ano</h3><div class="breve-box">📌 Em breve materiais disponíveis</div></div>
+  <div class="ano"><h3>2º Ano</h3><div class="breve-box">📌 Em breve materiais disponíveis</div></div>
+  <div class="ano"><h3>3º Ano</h3><div class="breve-box">📌 Em breve materiais disponíveis</div></div>
+
+  <!-- Pop-up -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <button class="close-btn" onclick="fecharPopup()">❌</button>
+      <p>esta faltando alguns é que tô com preguiça 😅</p>
+    </div>
+  </div>
+
+  <script>
+    const popup = document.getElementById('popup');
+    function abrirPopup() {
+      popup.classList.add('show');
+    }
+    function fecharPopup() {
+      popup.classList.remove('show');
+    }
+    window.onload = abrirPopup;
+  </script>
+</body>
+</html>
